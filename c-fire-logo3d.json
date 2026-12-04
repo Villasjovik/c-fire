@@ -1,0 +1,10 @@
+{
+  "svgPath": "c-fire.svg",
+  "svgFilename": "c-fire.svg",
+  "brandColor": "#FD5000",
+  "tone": "neutral",
+  "exposure": 0.4,
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://c-fire.eu/themes/custom/c_fire/logo.svg"
+}
